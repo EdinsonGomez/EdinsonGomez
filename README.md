@@ -12,12 +12,7 @@
 
 <p>
   What drives me is a passion for creating impactful technological solutions that not only solve problems but also provide exceptional experiences for end users.
-
-  Some projects:
 </p>
-
-- Countries App [Repositorio](https://github.com/EdinsonGomez/React-countries-app) | [Live Demo](https://react-countries-app-inky.vercel.app/)
-- Recipes App [Repositorio](https://github.com/EdinsonGomez/Recipe-app) | [Live Demo](https://recipe-app-two-cyan.vercel.app/)
 
 ## 🛠️ Tecnologies and tools
 
