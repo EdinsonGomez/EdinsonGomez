@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Edinson Gomez</h1>
 <h3>About Me...</h3>
 <p align="left">
-  I'm a Full Stack developer with experience in creating innovative web applications. My focus is on technologies such as JavaScript, ReactJs, NodeJS, and MongoDB, but I'm open to the possibility of learning and applying new languages. I adhere to best practices, such as clean code and style guides, to ensure the efficiency and maintainability of my projects.
+  I'm a Full Stack developer with experience in creating innovative web applications. My focus is on technologies such as JavaScript, Typescript, ReactJs, VueJs, NodeJS, and MongoDB, but I'm open to the possibility of learning and applying new languages. I adhere to best practices, such as clean code and style guides, to ensure the efficiency and maintainability of my projects.
 </p>
 
 <p align="left">
